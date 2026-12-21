@@ -6,18 +6,18 @@
 text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px}
 .dim{fill:#8b949e}.cy{fill:#00d9ff}.fg{fill:#c9d1d9}.gr{fill:#3fb950}.wh{fill:#f0fbff}
 @keyframes fadein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
-@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes cursor-blink{0%,49%{opacity:1}50%,100%{opacity:0}}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
 .ln{animation:fadein .35s ease-out both}
-.cursor{animation:blink 1.05s step-end infinite}
+.cursor{animation:cursor-blink 1.05s step-end infinite}
 .dot{animation:pulse 2s ease-in-out infinite}
 @keyframes tw{0%,100%{opacity:.9}50%{opacity:.15}}
 @keyframes fl{0%,40%,100%{opacity:1}45%,60%{opacity:.1}}
-@keyframes blink{0%,90%,100%{opacity:0}93%{opacity:1}}
+@keyframes plane-blink{0%,90%,100%{opacity:0}93%{opacity:1}}
 @keyframes fly{from{transform:translate(-24px,0)}to{transform:translate(904px,-30px)}}
 .s0{animation:tw 3s infinite}
 .f0{animation:fl 5s infinite}.f1{animation:fl 7s infinite 2s}.f2{animation:fl 9s infinite 4s}
-.plane{animation:fly 26s linear infinite}.bl{animation:blink 1.4s infinite}
+.plane{animation:fly 26s linear infinite}.bl{animation:plane-blink 1.4s infinite}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs>

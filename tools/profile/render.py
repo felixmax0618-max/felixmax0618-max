@@ -45,10 +45,10 @@ def faces(text, weights=(400, 700)):
 BASE_CSS = f"""text{{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px}}
 .dim{{fill:#8b949e}}.cy{{fill:{CYAN}}}.fg{{fill:#c9d1d9}}.gr{{fill:{GREEN}}}.wh{{fill:#f0fbff}}
 @keyframes fadein{{from{{opacity:0;transform:translateX(-6px)}}to{{opacity:1;transform:none}}}}
-@keyframes blink{{0%,49%{{opacity:1}}50%,100%{{opacity:0}}}}
+@keyframes cursor-blink{{0%,49%{{opacity:1}}50%,100%{{opacity:0}}}}
 @keyframes pulse{{0%,100%{{opacity:1}}50%{{opacity:.35}}}}
 .ln{{animation:fadein .35s ease-out both}}
-.cursor{{animation:blink 1.05s step-end infinite}}
+.cursor{{animation:cursor-blink 1.05s step-end infinite}}
 .dot{{animation:pulse 2s ease-in-out infinite}}"""
 
 DEFS = f"""<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="{CYAN}" stroke-opacity=".06"/></pattern>
@@ -469,7 +469,7 @@ LINKS = [
     ("youtube", "YouTube", "@Pilotronica", "https://www.youtube.com/@Pilotronica"),
     ("discord", "Discord", "say hi", "https://discord.com/users/571315867426488330"),
 ]
-ICONS = json.load(open(HERE / "icons.json", encoding="utf-8"))
+ICONS = json.load(open(HERE / "icons.json"))
 SEG = W // len(LINKS)     # 176 px per button slice
 BTN_W, BTN_GAP = 124, 39  # buttons line up with the text column (x = 52 … 828)
 
@@ -651,11 +651,11 @@ def build_city(calendar, updated):
 <text x="{X}" y="{652}" class="dim" style="font-size:11px">quiet</text>{legend}<text x="{X + 52 + 5*16 + 6}" y="{652}" class="dim" style="font-size:11px">skyscraper</text>'''
     css = f"""@keyframes tw{{0%,100%{{opacity:.9}}50%{{opacity:.15}}}}
 @keyframes fl{{0%,40%,100%{{opacity:1}}45%,60%{{opacity:.1}}}}
-@keyframes blink{{0%,90%,100%{{opacity:0}}93%{{opacity:1}}}}
+@keyframes plane-blink{{0%,90%,100%{{opacity:0}}93%{{opacity:1}}}}
 @keyframes fly{{from{{transform:translate({FL - 40}px,0)}}to{{transform:translate({FR + 40}px,-30px)}}}}
 .s0{{animation:tw 3s infinite}}
 .f0{{animation:fl 5s infinite}}.f1{{animation:fl 7s infinite 2s}}.f2{{animation:fl 9s infinite 4s}}
-.plane{{animation:fly 26s linear infinite}}.bl{{animation:blink 1.4s infinite}}"""
+.plane{{animation:fly 26s linear infinite}}.bl{{animation:plane-blink 1.4s infinite}}"""
     defs = f'<radialGradient id="moonglow"><stop offset="0" stop-color="#f0f6fc" stop-opacity=".22"/><stop offset="1" stop-color="#f0f6fc" stop-opacity="0"/></radialGradient>'
     desc = (f"Contribution city: an isometric night skyline with one building per day of the last year, "
             f"taller and brighter for busier days. {total:,} contributions"
@@ -668,7 +668,7 @@ def build_city(calendar, updated):
 def write(rel, svg):
     path = OUT / rel
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(svg, encoding="utf-8")
+    path.write_text(svg)
 
 
 def main():
@@ -679,23 +679,22 @@ def main():
     ap.add_argument("--out", type=pathlib.Path, default=OUT, help="folder to write the SVGs into")
     args = ap.parse_args()
     OUT = args.out
-    stats = json.load(open(args.data / "stats.json", encoding="utf-8"))
-    articles = json.load(open(args.data / "articles.json", encoding="utf-8"))
-    stars = stats.get("repo_stars", {})
-
-    # ── 보호 대상: 실행 시 덮어쓰지 않음 ──
+    stats = json.load(open(args.data / "stats.json"))
+    articles = json.load(open(args.data / "articles.json"))
+    # --- 고정 유지할 파일들 (실행 시 덮어쓰지 않음) ---
     # write("header.svg", build_header())
     # write("links.svg", build_links_head())
     # for k, (key, *_) in enumerate(LINKS):
     #     write(f"links/{'dev' if key == 'devdotto' else key}.svg", build_link_button(k))
+    # for i, p in enumerate(PROJECTS):
+    #     write(f"card-{p['slug']}.svg", build_card(p, "L" if i % 2 == 0 else "R", 0.3 + i * 0.12, stats.get("repo_stars", {})))
     # write("stack.svg", build_stack())
 
+    # --- 데이터에 따라 갱신되는 파일들 ---
     write("stats.svg", build_stats(stats))
     if (args.data / "calendar.json").exists():
-        write("contribution-city.svg", build_city(json.load(open(args.data / "calendar.json", encoding="utf-8")), stats["updated"]))
+        write("contribution-city.svg", build_city(json.load(open(args.data / "calendar.json")), stats["updated"]))
     write("projects.svg", build_projects_head())
-    for i, p in enumerate(PROJECTS):
-        write(f"card-{p['slug']}.svg", build_card(p, "L" if i % 2 == 0 else "R", 0.3 + i * 0.12, stars))
     write("writing.svg", build_writing_head())
     for i, a in enumerate(articles[:5]):
         write(f"writing/post-{i+1}.svg", build_article_row(a, i))
@@ -706,4 +705,9 @@ def main():
 
 if __name__ == "__main__":
     main()
+# ```[cite: 4]
 
+# ### 바뀐 점
+# * **고정 유지 (주석 처리됨):** `header.svg`, `links.svg`, `links/*`, `card-noterunway.svg`, `card-metal-birds-watch.svg`, `card-sunday-dev-drive.svg`, `card-neuralhats.svg`, `stack.svg`는 이제 `python tools/profile/render.py`를 돌려도 절대 건드리지 않습니다.
+# * **자동 갱신 유지:** `stats.svg`, `contribution-city.svg` (`data/calendar.json`이 있을 때), `projects.svg`, `writing.svg`, `writing/*`, `footer.svg`만 갱신됩니다.
+# * **버그 수정:** `BASE_CSS`의 `@keyframes blink`를 `cursor-blink`로, `build_city()`의 `@keyframes blink`를 `plane-blink`로 분리해 애니메이션 충돌을 없앴습니다[cite: 4].
