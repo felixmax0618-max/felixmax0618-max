@@ -8,10 +8,10 @@
 <a href="https://github.com/felixmax0618-max/noterunway"><img src="./assets/card-noterunway.svg" width="50%" align="top" alt="NoteRunway — hackathon winner. AI-powered Notion workspace management: clean up and organize your workspace with deterministic scans and AI analysis. Next.js, TypeScript, MCP."></a><a href="https://github.com/felixmax0618-max/metal-birds-watch"><img src="./assets/card-metal-birds-watch.svg" width="50%" align="top" alt="Metal Birds Watch — hackathon winner. Real-time notifications when planes fly over your location, with live aircraft data on an interactive map. Node.js, Leaflet, JavaScript."></a>
 <a href="https://github.com/felixmax0618-max/sunday-dev-drive"><img src="./assets/card-sunday-dev-drive.svg" width="50%" align="top" alt="Sunday DEV Drive — DEV Weekend Challenge. A synthwave drive through your DEV Community articles, with your posts lit up on neon roadside billboards. Three.js, JavaScript, DEV API."></a><a href="https://github.com/felixmax0618-max/neuralhats"><img src="./assets/card-neuralhats.svg" width="50%" align="top" alt="NeuralHats — Gemma 4 Challenge. Six AI personas debate any topic using the Six Thinking Hats framework. Runs fully local. React, FastAPI, Gemma 4."></a>
 <img src="./assets/stack.svg" width="100%" align="top" alt="Tech stack. Languages: C#, Java, TypeScript, JavaScript, Python. Frameworks: .NET, Node.js, FastAPI. Databases: PostgreSQL, MS SQL, MySQL, Redis, MongoDB. Cloud: AWS, Azure. Front-end: React, Next.js, Three.js, Tailwind CSS.">
-<img src="./assets/writing.svg" width="100%" align="top" alt="Writing: latest articles on DEV Community">
+<!-- <img src="./assets/writing.svg" width="100%" align="top" alt="Writing: latest articles on DEV Community"> -->
 <!-- writing:start -->
 
 <!-- writing:end -->
-<a href="https://dev.to/felixmax0618-max"><img src="./assets/writing/all-articles.svg" width="100%" align="top" alt="Read all articles on DEV Community"></a>
+<!-- <a href="https://dev.to/felixmax0618-max"><img src="./assets/writing/all-articles.svg" width="100%" align="top" alt="Read all articles on DEV Community"></a> -->
 <img src="./assets/footer.svg" width="100%" align="top" alt="Connection closed.">
 </p>
