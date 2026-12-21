@@ -16,22 +16,6 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 <path d="M424 -40V240" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)" />
 <rect x="0" y="0" width="424" height="200" fill="#03040a" />
 <rect x="0" y="0" width="424" height="200" fill="url(#grid)" />
-<g class="ln" style="animation-delay:0.66s">
-<path d="M10 12H372L388 28V188H26L10 172Z" fill="#00d9ff" fill-opacity=".035" />
-<path d="M10 12H372L388 28V188H26L10 172Z" fill="none" stroke="#00d9ff" stroke-opacity=".4" />
-<path d="M372 12L388 28" stroke="#00d9ff" stroke-width="2" />
-<text x="28" y="44" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".6" style="font-size:13.5px">Local RAG &amp; Autonomous Research Agents</text>
-<text x="28" y="44" font-weight="700" class="cy" style="font-size:13.5px">Local RAG &amp; Autonomous Research Agents</text>
-<path d="M352 41l7-7M353 34h6v6" fill="none" stroke="#00d9ff" stroke-width="1.5" />
-<rect x="28" y="56" width="144" height="18" fill="none" stroke="#ff2bd6" stroke-opacity=".8" />
-<text x="36" y="69" letter-spacing="1" fill="#ff2bd6" style="font-size:11px">RAG · AI AGENTS</text>
-<text x="28" y="96" class="fg" style="font-size:12px">• Private document Q&amp;A system using RAG.</text>
-<text x="28" y="114" class="fg" style="font-size:12px">• Document retrieval &amp; embedding workflows.</text>
-<text x="28" y="132" class="fg" style="font-size:12px">• Multi-step AI research &amp; info gathering.</text>
-<text x="28" y="150" class="fg" style="font-size:12px">• Structured research reporting workflows.</text>
-<text x="28" y="172" class="dim" style="font-size:11px">Python · LLMs · RAG · Embeddings · AI Agents</text>
-<path transform="translate(342.8 160) scale(.55)" d="M10 0l2.9 6.6 7.1.6-5.4 4.7 1.6 7L10 15.2 3.8 18.9l1.6-7L0 7.2l7.1-.6z" fill="#e3b341" />
-<text x="370" y="172" text-anchor="end" class="dim" style="font-size:12px">4</text>
-</g>
+
 <path d="M424 0V200" fill="none" stroke="#00d9ff" stroke-width="1.2" />
 </svg>
