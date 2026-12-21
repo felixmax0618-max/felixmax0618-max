@@ -180,7 +180,6 @@ def build_footer():
     return slice_svg(h, body, title="End of profile", desc="Connection closed.", text=text, bottom=True)
 
 
-
 # ────────────────────────────── projects ──────────────────────────────
 HW = W // 2   # half-slice width (440, a multiple of 40 so the grid stays aligned)
 
@@ -266,7 +265,6 @@ def build_card(p, side, delay, stars=None):
     text = p["name"] + p["tag"] + p["desc"] + p["stack"] + str(p["stars"])
     return half_slice(CARD_H, side, body, title=p["name"],
                       desc=f'{p["name"]}: {p["desc"]} Built with {p["stack"].replace(" · ", ", ")}. {p["stars"]} stars.', text=text)
-
 
 
 # ─────────────────────────────── stats ────────────────────────────────
@@ -471,7 +469,7 @@ LINKS = [
     ("youtube", "YouTube", "@Pilotronica", "https://www.youtube.com/@Pilotronica"),
     ("discord", "Discord", "say hi", "https://discord.com/users/571315867426488330"),
 ]
-ICONS = json.load(open(HERE / "icons.json"))
+ICONS = json.load(open(HERE / "icons.json", encoding="utf-8"))
 SEG = W // len(LINKS)     # 176 px per button slice
 BTN_W, BTN_GAP = 124, 39  # buttons line up with the text column (x = 52 … 828)
 
@@ -532,6 +530,7 @@ def build_link_button(k):
 {f'<path d="{rails}" fill="none" stroke="{CYAN}" stroke-width="1.2"/>' if rails else ""}
 </svg>
 '''
+
 
 # ─────────────────────────── contribution city ────────────────────────
 
@@ -669,7 +668,7 @@ def build_city(calendar, updated):
 def write(rel, svg):
     path = OUT / rel
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(svg)
+    path.write_text(svg, encoding="utf-8")
 
 
 def main():
@@ -680,20 +679,23 @@ def main():
     ap.add_argument("--out", type=pathlib.Path, default=OUT, help="folder to write the SVGs into")
     args = ap.parse_args()
     OUT = args.out
-    stats = json.load(open(args.data / "stats.json"))
-    articles = json.load(open(args.data / "articles.json"))
+    stats = json.load(open(args.data / "stats.json", encoding="utf-8"))
+    articles = json.load(open(args.data / "articles.json", encoding="utf-8"))
     stars = stats.get("repo_stars", {})
-    write("header.svg", build_header())
-    write("links.svg", build_links_head())
-    for k, (key, *_) in enumerate(LINKS):
-        write(f"links/{'dev' if key == 'devdotto' else key}.svg", build_link_button(k))
+
+    # ── 보호 대상: 실행 시 덮어쓰지 않음 ──
+    # write("header.svg", build_header())
+    # write("links.svg", build_links_head())
+    # for k, (key, *_) in enumerate(LINKS):
+    #     write(f"links/{'dev' if key == 'devdotto' else key}.svg", build_link_button(k))
+    # write("stack.svg", build_stack())
+
     write("stats.svg", build_stats(stats))
     if (args.data / "calendar.json").exists():
-        write("contribution-city.svg", build_city(json.load(open(args.data / "calendar.json")), stats["updated"]))
+        write("contribution-city.svg", build_city(json.load(open(args.data / "calendar.json", encoding="utf-8")), stats["updated"]))
     write("projects.svg", build_projects_head())
     for i, p in enumerate(PROJECTS):
         write(f"card-{p['slug']}.svg", build_card(p, "L" if i % 2 == 0 else "R", 0.3 + i * 0.12, stars))
-    write("stack.svg", build_stack())
     write("writing.svg", build_writing_head())
     for i, a in enumerate(articles[:5]):
         write(f"writing/post-{i+1}.svg", build_article_row(a, i))
@@ -704,3 +706,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
