@@ -1,36 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="200" viewBox="0 0 440 200" role="img" aria-labelledby="t d">
-<title id="t">Android Field Operations Application</title>
-<desc id="d">Developed a native Android application for field operations and task management. Implemented offline task tracking and local SQLite storage. Integrated REST APIs for backend communication and synchronization. Technologies: Kotlin, Java, Android SDK, REST APIs, SQLite.</desc>
-<style>
-text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px}
-.dim{fill:#8b949e}.cy{fill:#00d9ff}.fg{fill:#c9d1d9}.gr{fill:#3fb950}.wh{fill:#f0fbff}
-@keyframes fadein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
-.ln{animation:fadein .35s ease-out both}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
-<defs>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#00d9ff" stroke-opacity=".06" /></pattern>
-<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" /></filter>
-<filter id="g" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="4" /></filter>
-</defs>
-<path d="M16 -40V240" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)" />
-<rect x="16" y="0" width="424" height="200" fill="#03040a" />
-<rect x="16" y="0" width="424" height="200" fill="url(#grid)" />
-<g class="ln" style="animation-delay:0.30s">
-<path d="M52 12H414L430 28V188H68L52 172Z" fill="#00d9ff" fill-opacity=".035" />
-<path d="M52 12H414L430 28V188H68L52 172Z" fill="none" stroke="#00d9ff" stroke-opacity=".4" />
-<path d="M414 12L430 28" stroke="#00d9ff" stroke-width="2" />
-<text x="70" y="44" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".6" style="font-size:13.5px">Android Field Operations Application</text>
-<text x="70" y="44" font-weight="700" class="cy" style="font-size:13.5px">Android Field Operations Application</text>
-<path d="M368 41l7-7M369 34h6v6" fill="none" stroke="#00d9ff" stroke-width="1.5" />
-<rect x="70" y="56" width="128" height="18" fill="none" stroke="#3fb950" stroke-opacity=".8" />
-<text x="78" y="69" letter-spacing="1" fill="#3fb950" style="font-size:11px">ANDROID · NATIVE</text>
-<text x="70" y="98" class="fg" style="font-size:11.5px">• Native Android app for field ops &amp; tasks.</text>
-<text x="70" y="118" class="fg" style="font-size:11.5px">• Offline task tracking &amp; SQLite storage.</text>
-<text x="70" y="138" class="fg" style="font-size:11.5px">• REST APIs for backend sync &amp; comms.</text>
-<text x="70" y="172" class="dim" style="font-size:10.5px">Kotlin · Java · Android SDK · REST APIs · SQLite</text>
-<path transform="translate(382 160) scale(.55)" d="M10 0l2.9 6.6 7.1.6-5.4 4.7 1.6 7L10 15.2 3.8 18.9l1.6-7L0 7.2l7.1-.6z" fill="#e3b341" />
-<text x="412" y="172" text-anchor="end" class="dim" style="font-size:12px">13</text>
-</g>
-<path d="M16 0V200" fill="none" stroke="#00d9ff" stroke-width="1.2" />
+  <title id="t">Local RAG &amp; Autonomous Research Agents</title>
+  <desc id="d">Local RAG &amp; Autonomous Research Agents. Technologies: Python, LLMs, RAG, Embeddings, AI Agents. Developed a private document question-answering system using RAG; implemented document retrieval and embedding-based workflows; built multi-step AI research agents for automated information gathering; designed structured research reporting workflows.</desc>
+  <style>
+    text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px}
+    .dim{fill:#8b949e}.cy{fill:#00d9ff}.fg{fill:#c9d1d9}.gr{fill:#3fb950}
+    @keyframes fadein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+    .ln{animation:fadein .35s ease-out both}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#00d9ff" stroke-opacity=".06" />
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    <filter id="g" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="4" />
+    </filter>
+  </defs>
+
+  <path d="M16 -40V240" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)" />
+  <rect x="16" y="0" width="424" height="200" fill="#03040a" />
+  <rect x="16" y="0" width="424" height="200" fill="url(#grid)" />
+
+  <g class="ln" style="animation-delay:.2s">
+    <path d="M52 12H414L430 28V188H68L52 172Z" fill="#00d9ff" fill-opacity=".035" />
+    <path d="M52 12H414L430 28V188H68L52 172Z" fill="none" stroke="#00d9ff" stroke-opacity=".4" />
+    <path d="M414 12L430 28" stroke="#00d9ff" stroke-width="2" />
+
+    <text x="70" y="42" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".6" style="font-size:15.5px">Local RAG &amp; Autonomous Research Agents</text>
+    <text x="70" y="42" font-weight="700" class="cy" style="font-size:15.5px">Local RAG &amp; Autonomous Research Agents</text>
+    <path d="M401 39l7-7M403 32h5v5" fill="none" stroke="#00d9ff" stroke-width="1.6" />
+
+    <rect x="70" y="54" width="336" height="18" fill="none" stroke="#3fb950" stroke-opacity=".8" />
+    <text x="78" y="67" letter-spacing="0.4" fill="#3fb950" style="font-size:10.5px">Python · LLMs · RAG · Embeddings · AI Agents</text>
+
+    <text x="70" y="94" class="fg" style="font-size:11.5px">• Private document Q&amp;A system using RAG</text>
+    <text x="70" y="114" class="fg" style="font-size:11.5px">• Retrieval &amp; embedding-based workflows</text>
+    <text x="70" y="134" class="fg" style="font-size:11.5px">• Multi-step AI agents for info gathering</text>
+    <text x="70" y="154" class="fg" style="font-size:11.5px">• Structured research reporting workflows</text>
+
+    <text x="70" y="176" class="dim" style="font-size:11px">AI / RAG</text>
+    <path transform="translate(384 166) scale(.55)" d="M10 0l2.9 6.6 7.1.6-5.4 4.7 1.6 7L10 15.2 3.8 18.9l1.6-7L0 7.2l7.1-.6z" fill="#e3b341" />
+    <text x="412" y="176" text-anchor="end" class="dim" style="font-size:11px">—</text>
+  </g>
+
+  <path d="M16 0V200" fill="none" stroke="#00d9ff" stroke-width="1.2" />
 </svg>
