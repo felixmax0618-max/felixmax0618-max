@@ -49,7 +49,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 <g class="ln" style="animation-delay:2.25s"><text class="fg" x="52" y="242"><tspan class="cy">&gt;&gt;</tspan> Skilled in TypeScript, JavaScript, React, Node.js, Python, Kotlin,
 and Java</text></g>
 <g class="ln" style="animation-delay:2.50s"><text class="fg" x="52" y="266"><tspan class="cy">&gt;&gt;</tspan>  Holds a B.Sc. in Computer Science from the University of Potsdam.
- <tspan class="cy" font-weight="700">PILOTRONICA</tspan></text></g>
+ <tspan class="cy" font-weight="700"></tspan></text></g>
 <g class="ln" style="animation-delay:2.8s">
 <text x="52" y="304" class="gr">$</text>
 <rect class="cursor" x="70" y="291" width="10" height="17" fill="#00d9ff"/>
