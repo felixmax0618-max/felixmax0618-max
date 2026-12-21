@@ -695,7 +695,7 @@ def main():
     if (args.data / "calendar.json").exists():
         write("contribution-city.svg", build_city(json.load(open(args.data / "calendar.json")), stats["updated"]))
     write("projects.svg", build_projects_head())
-    write("writing.svg", build_writing_head())
+    # write("writing.svg", build_writing_head())
     for i, a in enumerate(articles[:5]):
         write(f"writing/post-{i+1}.svg", build_article_row(a, i))
     write("writing/all-articles.svg", build_writing_more())
