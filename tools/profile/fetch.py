@@ -19,10 +19,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-USER = "georgekobaidze"
+USER = "felixmax0618-max"
 HACKATHON_WINS = 2
 DATA = pathlib.Path(__file__).resolve().parent / "data"
-UA = "georgekobaidze-profile-updater"
+UA = "felixmax0618-max-profile-updater"
 
 
 # ─────────────────────────────── helpers ───────────────────────────────
