@@ -21,5 +21,14 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 
 <rect x="0" y="0" width="176" height="80" fill="#03040a"/>
 <rect x="0" y="0" width="176" height="80" fill="url(#grid)"/>
+<g class="ln" style="animation-delay:0.49s">
+<path d="M13 12H125L137 24V68H13Z" fill="#00d9ff" fill-opacity=".05"/>
+<path d="M13 12H125L137 24V68H13Z" fill="none" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M125 12L137 24" stroke="#00d9ff" stroke-width="2"/>
+<g filter="url(#g)" opacity=".5"><path transform="translate(25 23) scale(0.75)" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" fill="#00d9ff"/></g>
+<path transform="translate(25 23) scale(0.75)" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" fill="#00d9ff"/>
+<text x="51" y="37" font-weight="700" class="cy" style="font-size:13px">YouTube</text>
+<text x="25" y="58" class="dim" style="font-size:10px">@Pilotronica</text>
+</g>
 
 </svg>
