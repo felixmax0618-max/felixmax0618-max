@@ -1,41 +1,30 @@
 {
   "updated": "2026-12-21",
   "year": 2026,
-  "created_at": "2016-12-26T08:38:44Z",
-  "stars": 71,
-  "forks": 21,
-  "followers": 87,
-  "commits_year": 745,
-  "commits_all": 851,
-  "prs": 159,
-  "prs_merged": 154,
-  "streak_current": 0,
-  "streak_longest": 24,
+  "created_at": "2026-11-27T11:25:42Z",
+  "stars": 1,
+  "forks": 0,
+  "followers": 5,
+  "commits_year": 24,
+  "commits_all": 24,
+  "prs": 1,
+  "prs_merged": 1,
+  "streak_current": 2,
+  "streak_longest": 2,
   "hackathon_wins": 2,
   "languages": {
-    "TypeScript": 476092,
-    "JavaScript": 221963,
-    "Python": 157545,
-    "C#": 136225,
-    "CSS": 85328,
-    "HTML": 60473,
-    "Shell": 10327,
-    "PowerShell": 7766,
-    "Smalltalk": 592
+    "JavaScript": 4968536,
+    "TypeScript": 560129,
+    "CSS": 323018,
+    "Python": 50728,
+    "HTML": 1148
   },
   "repo_stars": {
-    "felixmax0618-max": 22,
-    "design-patterns": 0,
-    "vscode-settings": 0,
-    "oh-my-posh": 0,
-    "dotnet-templates": 0,
-    "dotnet10-playground": 1,
-    "metal-birds-watch": 14,
-    "sunday-dev-drive": 8,
-    "noterunway": 15,
-    "neuralhats": 9,
-    "georgian-language-benchmarks": 1,
-    "dotnet11-playground": 1
+    "shopping-mall-backend": 0,
+    "shopping-mall-frontend": 0,
+    "article-frontend": 0,
+    "chatting": 1,
+    "felixmax0618-max": 0
   },
   "dev": {
     "articles": 0,
@@ -44,6 +33,6 @@
     "views": 140759,
     "followers": 18587
   },
-  "contributions_year": 1161,
-  "contributions_all": 1801
+  "contributions_year": 40,
+  "contributions_all": 40
 }
