@@ -174,9 +174,9 @@ def build_header():
 # ─────────────────────────────── footer ───────────────────────────────
 def build_footer():
     h = 80
-    text = "$ exit connection to georgekobaidze closed. // EOF"
+    text = "$ exit connection to felixmax0618-max closed. // EOF"
     body = f'''<text x="{X}" y="30" class="dim"><tspan class="gr">$</tspan> exit</text>
-<text x="{X}" y="52" class="dim">connection to <tspan class="cy">georgekobaidze</tspan> closed. <tspan fill="#484f58">// EOF</tspan></text>'''
+<text x="{X}" y="52" class="dim">connection to <tspan class="cy">felixmax0618-max</tspan> closed. <tspan fill="#484f58">// EOF</tspan></text>'''
     return slice_svg(h, body, title="End of profile", desc="Connection closed.", text=text, bottom=True)
 
 
@@ -211,16 +211,16 @@ def half_slice(h, side, body, *, title, desc, text, weights=(400, 700)):
 
 
 PROJECTS = [
-    dict(slug="noterunway", name="NoteRunway", url="https://github.com/georgekobaidze/noterunway",
+    dict(slug="noterunway", name="NoteRunway", url="https://github.com/felixmax0618-max/noterunway",
          tag="HACKATHON WINNER", tagc=GREEN, stars=13, stack="Next.js · TypeScript · MCP",
          desc="AI-powered Notion workspace management: clean up and organize your workspace with deterministic scans and AI analysis."),
-    dict(slug="metal-birds-watch", name="Metal Birds Watch", url="https://github.com/georgekobaidze/metal-birds-watch",
+    dict(slug="metal-birds-watch", name="Metal Birds Watch", url="https://github.com/felixmax0618-max/metal-birds-watch",
          tag="HACKATHON WINNER", tagc=GREEN, stars=7, stack="Node.js · Leaflet · JavaScript",
          desc="Real-time notifications when planes fly over your location, with live aircraft data on an interactive map."),
-    dict(slug="sunday-dev-drive", name="Sunday DEV Drive", url="https://github.com/georgekobaidze/sunday-dev-drive",
+    dict(slug="sunday-dev-drive", name="Sunday DEV Drive", url="https://github.com/felixmax0618-max/sunday-dev-drive",
          tag="DEV WEEKEND CHALLENGE", tagc=MAGENTA, stars=9, stack="Three.js · JavaScript · DEV API",
          desc="A synthwave drive through your DEV Community articles, with your posts lit up on neon roadside billboards."),
-    dict(slug="neuralhats", name="NeuralHats", url="https://github.com/georgekobaidze/neuralhats",
+    dict(slug="neuralhats", name="NeuralHats", url="https://github.com/felixmax0618-max/neuralhats",
          tag="GEMMA 4 CHALLENGE", tagc=MAGENTA, stars=4, stack="React · FastAPI · Gemma 4",
          desc="Six AI personas debate any topic using the Six Thinking Hats framework. Runs fully local."),
 ]
@@ -295,7 +295,7 @@ def build_stats(d):
     yrs = (y - since).days // 365
     parts = []
     parts.append(heading(44, "stats", "// 02"))
-    parts.append(f'<g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> gh stats --user georgekobaidze</text></g>')
+    parts.append(f'<g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> gh stats --user felixmax0618-max</text></g>')
     # row 1 — big tiles
     tw, gap, ty, th = 182, 16, 118, 92
     t1 = [("TOTAL STARS", fmt(d["stars"]), f"across {d.get('repo_count', 'all')} repos" if d.get("repo_count") else "across all repos"),
@@ -358,7 +358,7 @@ def build_stats(d):
     fy = ry + rh + 30
     if t3:
         dy = ry + rh + 34
-        parts.append(f'<g class="ln" style="animation-delay:.8s"><text x="{X}" y="{dy}" class="dim"><tspan class="gr">$</tspan> dev stats --user georgekobaidze</text></g>')
+        parts.append(f'<g class="ln" style="animation-delay:.8s"><text x="{X}" y="{dy}" class="dim"><tspan class="gr">$</tspan> dev stats --user felixmax0618-max</text></g>')
         n = len(t3)
         dw = (FR - 36 - X - (n - 1) * 12) / n
         for i, (lab, val) in enumerate(t3):
@@ -366,7 +366,7 @@ def build_stats(d):
         fy = dy + 16 + 76 + 30
     parts.append(f'<text x="{FR-36}" y="{fy}" text-anchor="end" fill="#484f58" style="font-size:11px">// last sync {d["updated"]}</text>')
     h = up40(fy + 16)
-    text = "".join(str(x) for x in ["~/stats// 02$ gh stats --user georgekobaidze dev stats", "".join(p for p in parts)])
+    text = "".join(str(x) for x in ["~/stats// 02$ gh stats --user felixmax0618-max dev stats", "".join(p for p in parts)])
     text = re.sub(r"<[^>]+>", "", text) + "0123456789,—%.★()d"
     activity = (f"{d['contributions_year']} contributions in {d['year']}, {d['contributions_all']} all time"
                 if "contributions_year" in d else f"{d['commits_year']} commits in {d['year']}, {d['commits_all']} all time")
@@ -465,9 +465,9 @@ def build_writing_more():
 
 # ──────────────────────────────── links ───────────────────────────────
 LINKS = [
-    ("devdotto", "DEV", "@georgekobaidze", "https://dev.to/georgekobaidze"),
+    ("devdotto", "DEV", "@felixmax0618-max", "https://dev.to/felixmax0618-max"),
     ("linkedin", "LinkedIn", "in/giorgikobaidze", "https://www.linkedin.com/in/giorgikobaidze/"),
-    ("x", "X", "@georgekobaidze", "https://x.com/georgekobaidze"),
+    ("x", "X", "@felixmax0618-max", "https://x.com/felixmax0618-max"),
     ("youtube", "YouTube", "@Pilotronica", "https://www.youtube.com/@Pilotronica"),
     ("discord", "Discord", "say hi", "https://discord.com/users/571315867426488330"),
 ]
@@ -486,8 +486,8 @@ def icon_markup(key, x, y, size=18):
 
 def build_links_head():
     body = heading(44, "links", "// 01") + f'''
-<g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> ping georgekobaidze --all-channels</text></g>'''
-    return slice_svg(120, body, title="Links", desc="Where to find me", text="~/links// 01$ ping georgekobaidze --all-channels")
+<g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> ping felixmax0618-max --all-channels</text></g>'''
+    return slice_svg(120, body, title="Links", desc="Where to find me", text="~/links// 01$ ping felixmax0618-max --all-channels")
 
 
 def build_link_button(k):
